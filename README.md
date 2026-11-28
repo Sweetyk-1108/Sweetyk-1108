@@ -9,7 +9,7 @@
 ⚡ Fun fact: I love exploring new technologies and turning creative ideas into real-world projects!
 
 🌐 Socials:
-[LinkedIn](https://linkedin.com/in/Sweety Kumari) email
+[LinkedIn](https://linkedin.com/in/Sweety-kumari-6629203b7) email
 
 💻 Tech Stack:
 MySQL Portfolio Adobe Canva MongoDB C HTML5 CSS3 Java JavaScript Python Google Cloud Oracle Django FastAPI Next JS NodeJS
