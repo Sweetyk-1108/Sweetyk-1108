@@ -14,7 +14,7 @@
 💻 Tech Stack:
 MySQL, Portfolio , Adobe, Canva, MongoDB, C, HTML5, CSS, Java, JavaScript, Python,
 
-Google Cloud, Oracle, Django, FastAPI, Next JS, NodeJS
+   Google Cloud, Oracle, Django, FastAPI, Next JS, NodeJS
 
 📊 GitHub Stats:
 
